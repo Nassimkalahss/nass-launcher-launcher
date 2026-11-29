@@ -9,15 +9,15 @@
   "games": [
     {
       "cover": "https://raw.githubusercontent.com/Nassimkalahss/nass-launcher-launcher/main/assets/886f1bdc-37cd-437a-95d8-632e26802edd-23754.png",
+      "downloadUrl": "https://github.com/Nassimkalahss/nass-launcher-launcher/releases/download/new-game-vnht-v1.0.0/new-game-vnht-1.0.0.zip",
+      "entry": "Project Netherlands.exe",
       "genres": [],
       "id": "new-game-vnht",
+      "sizeBytes": 168049075,
       "tagline": "",
       "title": "PROJECT NETHERLANDS",
       "type": "download",
-      "version": "1.0.0",
-      "downloadUrl": "https://github.com/Nassimkalahss/nass-launcher-launcher/releases/download/new-game-vnht-v1.0.0/new-game-vnht-1.0.0.zip",
-      "entry": "Project Netherlands.exe",
-      "sizeBytes": 168049075
+      "version": "1.0.0"
     }
   ],
   "minimizeOnPlay": false,
