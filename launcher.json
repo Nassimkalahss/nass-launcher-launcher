@@ -14,7 +14,10 @@
       "tagline": "",
       "title": "PROJECT NETHERLANDS",
       "type": "download",
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "downloadUrl": "https://github.com/Nassimkalahss/nass-launcher-launcher/releases/download/new-game-vnht-v1.0.0/new-game-vnht-1.0.0.zip",
+      "entry": "Project Netherlands.exe",
+      "sizeBytes": 168049075
     }
   ],
   "minimizeOnPlay": false,
